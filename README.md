@@ -17,3 +17,4 @@
 ## non-configuration issues
 - needs authentication
 - needs testing for fastify routes, not just utilities
+- logging needs to have persistant storage for production
